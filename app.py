@@ -20,7 +20,6 @@ from analysis.noise_detection import NoiseDetector
 from text_processing.grammar import GrammarCorrector
 from text_processing.cleaning import TranscriptCleaner
 from text_processing.summarizer import Summarizer
-from editor.transcript_editor import TranscriptEditor
 from export.pdf_generator import PDFGenerator
 from export.docx_generator import DOCXGenerator
 
